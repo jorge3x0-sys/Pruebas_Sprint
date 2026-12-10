@@ -1,0 +1,5 @@
+[console_scripts]
+aruco_detector = g10_prii3_nav_turtlebot.aruco_detector:main
+autonomous_navigation = g10_prii3_nav_turtlebot.autonomous_navigation:main
+predefined_navigation = g10_prii3_nav_turtlebot.predefined_navigation:main
+

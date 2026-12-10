@@ -1,0 +1,7 @@
+image: Mapa_F1L3_g10_prii3.pgm
+mode: trinary
+resolution: 0.05
+origin: [-5.27, -4.27, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25
