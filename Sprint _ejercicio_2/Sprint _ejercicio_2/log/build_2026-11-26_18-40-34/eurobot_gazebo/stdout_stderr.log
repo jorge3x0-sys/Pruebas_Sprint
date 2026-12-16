@@ -1,0 +1,148 @@
+running egg_info
+creating ../../build/eurobot_gazebo/eurobot_gazebo.egg-info
+writing ../../build/eurobot_gazebo/eurobot_gazebo.egg-info/PKG-INFO
+writing dependency_links to ../../build/eurobot_gazebo/eurobot_gazebo.egg-info/dependency_links.txt
+writing requirements to ../../build/eurobot_gazebo/eurobot_gazebo.egg-info/requires.txt
+writing top-level names to ../../build/eurobot_gazebo/eurobot_gazebo.egg-info/top_level.txt
+writing manifest file '../../build/eurobot_gazebo/eurobot_gazebo.egg-info/SOURCES.txt'
+reading manifest file '../../build/eurobot_gazebo/eurobot_gazebo.egg-info/SOURCES.txt'
+writing manifest file '../../build/eurobot_gazebo/eurobot_gazebo.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build
+creating /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build/lib
+creating /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build/lib/eurobot_gazebo
+copying eurobot_gazebo/__init__.py -> /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build/lib/eurobot_gazebo
+running install
+running install_lib
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages/eurobot_gazebo
+copying /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build/lib/eurobot_gazebo/__init__.py -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages/eurobot_gazebo
+byte-compiling /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages/eurobot_gazebo/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/ament_index
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/ament_index/resource_index
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/ament_index/resource_index/packages
+copying resource/eurobot_gazebo -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/ament_index/resource_index/packages
+copying package.xml -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/launch
+copying launch/eurobot_world.launch.py -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/launch
+copying launch/navigation.launch.py -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/launch
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/maps
+copying maps/eurobot.yaml -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/maps
+copying maps/eurobot.pgm -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/maps
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/config
+copying config/nav2_params.yaml -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/config
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds
+copying worlds/eurobot.world -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models
+copying worlds/models/modelos_2026.zip -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models
+copying worlds/models/modelos.zip -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56
+copying worlds/models/aruco_56/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56
+copying worlds/models/aruco_56/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56/materials/textures
+copying worlds/models/aruco_56/materials/textures/aruco_56.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56/materials/scripts
+copying worlds/models/aruco_56/materials/scripts/aruco_56.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_56/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8
+copying worlds/models/aruco_8/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8
+copying worlds/models/aruco_8/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8/materials/textures
+copying worlds/models/aruco_8/materials/textures/aruco_8.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8/materials/scripts
+copying worlds/models/aruco_8/materials/scripts/aruco_8.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_8/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59
+copying worlds/models/aruco_59/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59
+copying worlds/models/aruco_59/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59/materials/textures
+copying worlds/models/aruco_59/materials/textures/aruco_59.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59/materials/scripts
+copying worlds/models/aruco_59/materials/scripts/aruco_59.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_59/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52
+copying worlds/models/aruco_52/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52
+copying worlds/models/aruco_52/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52/materials/textures
+copying worlds/models/aruco_52/materials/textures/aruco_52.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52/materials/scripts
+copying worlds/models/aruco_52/materials/scripts/aruco_52.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_52/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51
+copying worlds/models/aruco_51/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51
+copying worlds/models/aruco_51/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51/materials/textures
+copying worlds/models/aruco_51/materials/textures/aruco_51.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51/materials/scripts
+copying worlds/models/aruco_51/materials/scripts/aruco_51.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_51/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58
+copying worlds/models/aruco_58/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58
+copying worlds/models/aruco_58/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58/materials/textures
+copying worlds/models/aruco_58/materials/textures/aruco_58.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58/materials/scripts
+copying worlds/models/aruco_58/materials/scripts/aruco_58.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_58/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/turtlebot3_waffle_aruco
+copying worlds/models/turtlebot3_waffle_aruco/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/turtlebot3_waffle_aruco
+copying worlds/models/turtlebot3_waffle_aruco/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/turtlebot3_waffle_aruco
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/valla
+copying worlds/models/valla/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/valla
+copying worlds/models/valla/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/valla
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/valla/meshes
+copying worlds/models/valla/meshes/valla.stl -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/valla/meshes
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3
+copying worlds/models/aruco_3/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3
+copying worlds/models/aruco_3/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3/materials/textures
+copying worlds/models/aruco_3/materials/textures/aruco_3.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3/materials/scripts
+copying worlds/models/aruco_3/materials/scripts/aruco_3.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_3/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54
+copying worlds/models/aruco_54/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54
+copying worlds/models/aruco_54/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54/materials/textures
+copying worlds/models/aruco_54/materials/textures/aruco_54.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54/materials/scripts
+copying worlds/models/aruco_54/materials/scripts/aruco_54.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_54/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57
+copying worlds/models/aruco_57/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57
+copying worlds/models/aruco_57/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57/materials/textures
+copying worlds/models/aruco_57/materials/textures/aruco_57.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57/materials/scripts
+copying worlds/models/aruco_57/materials/scripts/aruco_57.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_57/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55
+copying worlds/models/aruco_55/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55
+copying worlds/models/aruco_55/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55/materials/textures
+copying worlds/models/aruco_55/materials/textures/aruco_55.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55/materials/scripts
+copying worlds/models/aruco_55/materials/scripts/aruco_55.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_55/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53
+copying worlds/models/aruco_53/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53
+copying worlds/models/aruco_53/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53/materials/textures
+copying worlds/models/aruco_53/materials/textures/aruco_53.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53/materials/scripts
+copying worlds/models/aruco_53/materials/scripts/aruco_53.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/aruco_53/materials/scripts
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground
+copying worlds/models/eurobot_ground/model.sdf -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground
+copying worlds/models/eurobot_ground/model.config -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground/materials
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground/materials/textures
+copying worlds/models/eurobot_ground/materials/textures/suelo_eurobot.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground/materials/textures
+copying worlds/models/eurobot_ground/materials/textures/suelo_eurobot_2026.png -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground/materials/textures
+creating /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground/materials/scripts
+copying worlds/models/eurobot_ground/materials/scripts/eurobot.material -> /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/worlds/models/eurobot_ground/materials/scripts
+running install_egg_info
+Copying ../../build/eurobot_gazebo/eurobot_gazebo.egg-info to /home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages/eurobot_gazebo-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/proyectos/Descargas/Sprint/build/eurobot_gazebo/install.log'

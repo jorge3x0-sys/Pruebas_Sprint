@@ -1,0 +1,25 @@
+[0.911s] Invoking command in '/home/pau/Descargas/f1l3_gazebo/src/g10_prii3_nav_turtlebot': PYTHONPATH=/home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g10_prii3_nav_turtlebot build --build-base /home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/build install --record /home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/install.log --install-scripts $base/lib/g10_prii3_nav_turtlebot --single-version-externally-managed install_data
+[1.296s] running egg_info
+[1.297s] writing ../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/PKG-INFO
+[1.297s] writing dependency_links to ../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/dependency_links.txt
+[1.298s] writing entry points to ../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/entry_points.txt
+[1.298s] writing requirements to ../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/requires.txt
+[1.298s] writing top-level names to ../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/top_level.txt
+[1.301s] reading manifest file '../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/SOURCES.txt'
+[1.302s] writing manifest file '../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/SOURCES.txt'
+[1.302s] running build
+[1.302s] running build_py
+[1.303s] running install
+[1.303s] running install_lib
+[1.305s] running install_data
+[1.305s] copying launch/autonomous_navigation.launch.py -> /home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/launch
+[1.305s] copying launch/predefined_navigation.launch.py -> /home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/launch
+[1.305s] running install_egg_info
+[1.308s] removing '/home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot-0.0.0-py3.10.egg-info' (and everything under it)
+[1.308s] Copying ../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info to /home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot-0.0.0-py3.10.egg-info
+[1.309s] running install_scripts
+[1.336s] Installing aruco_detector script to /home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/g10_prii3_nav_turtlebot
+[1.336s] Installing autonomous_navigation script to /home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/g10_prii3_nav_turtlebot
+[1.337s] Installing predefined_navigation script to /home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/g10_prii3_nav_turtlebot
+[1.337s] writing list of installed files to '/home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/install.log'
+[1.368s] Invoked command in '/home/pau/Descargas/f1l3_gazebo/src/g10_prii3_nav_turtlebot' returned '0': PYTHONPATH=/home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pau/Descargas/f1l3_gazebo/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g10_prii3_nav_turtlebot build --build-base /home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/build install --record /home/pau/Descargas/f1l3_gazebo/build/g10_prii3_nav_turtlebot/install.log --install-scripts $base/lib/g10_prii3_nav_turtlebot --single-version-externally-managed install_data

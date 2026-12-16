@@ -1,0 +1,332 @@
+[0.056s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.056s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e2379f854b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e2379f84e20>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e2379f84e20>>, mixin_verb=('build',))
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.133s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.133s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/proyectos/Descargas/Sprint'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'ros'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extensions ['cmake', 'python']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'cmake'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'python'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extensions ['python_setup_py']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final) by extension 'python_setup_py'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'ros'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extensions ['cmake', 'python']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'cmake'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'python'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extensions ['python_setup_py']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo) by extension 'python_setup_py'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/build) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/build) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/build) ignored
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/install) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/install) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/install) ignored
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/log) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/log) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/log) ignored
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'ros'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extensions ['cmake', 'python']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'cmake'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'python'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extensions ['python_setup_py']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src) by extension 'python_setup_py'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo' with type 'ros.ament_python' and name 'f1l3_gazebo'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot) by extension 'ros'
+[0.146s] DEBUG:colcon.colcon_core.package_identification:Package 'f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot' with type 'ros.ament_python' and name 'g10_prii3_nav_turtlebot'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/eurobot_gazebo) by extension 'ros'
+[0.147s] DEBUG:colcon.colcon_core.package_identification:Package 'src/eurobot_gazebo' with type 'ros.ament_python' and name 'eurobot_gazebo'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/g10_prii3_move_turtlebot) by extension 'ros'
+[0.147s] DEBUG:colcon.colcon_core.package_identification:Package 'src/g10_prii3_move_turtlebot' with type 'ros.ament_python' and name 'g10_prii3_move_turtlebot'
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.147s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.158s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/proyectos/Descargas/Sprint/install
+[0.158s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 440 installed packages in /opt/ros/humble
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'eurobot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.183s] DEBUG:colcon.colcon_core.verb:Building package 'eurobot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/proyectos/Descargas/Sprint/build/eurobot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo', 'merge_install': False, 'path': '/home/proyectos/Descargas/Sprint/src/eurobot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'f1l3_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.183s] DEBUG:colcon.colcon_core.verb:Building package 'f1l3_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/proyectos/Descargas/Sprint/build/f1l3_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo', 'merge_install': False, 'path': '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'cmake_target' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'cmake_clean_first' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'cmake_force_configure' from command line to 'False'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'ament_cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.183s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_move_turtlebot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.183s] DEBUG:colcon.colcon_core.verb:Building package 'g10_prii3_move_turtlebot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot', 'merge_install': False, 'path': '/home/proyectos/Descargas/Sprint/src/g10_prii3_move_turtlebot', 'symlink_install': False, 'test_result_base': None}
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'cmake_args' from command line to 'None'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'cmake_target' from command line to 'None'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'cmake_clean_first' from command line to 'False'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'cmake_force_configure' from command line to 'False'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'ament_cmake_args' from command line to 'None'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.184s] Level 5:colcon.colcon_core.verb:set package 'g10_prii3_nav_turtlebot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.184s] DEBUG:colcon.colcon_core.verb:Building package 'g10_prii3_nav_turtlebot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot', 'merge_install': False, 'path': '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot', 'symlink_install': False, 'test_result_base': None}
+[0.184s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.184s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.184s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/proyectos/Descargas/Sprint/src/eurobot_gazebo' with build type 'ament_python'
+[0.184s] Level 1:colcon.colcon_core.shell:create_environment_hook('eurobot_gazebo', 'ament_prefix_path')
+[0.185s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/hook/ament_prefix_path.ps1'
+[0.186s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/hook/ament_prefix_path.dsv'
+[0.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/hook/ament_prefix_path.sh'
+[0.186s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.186s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.188s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo' with build type 'ament_python'
+[0.188s] Level 1:colcon.colcon_core.shell:create_environment_hook('f1l3_gazebo', 'ament_prefix_path')
+[0.188s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/hook/ament_prefix_path.ps1'
+[0.188s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/hook/ament_prefix_path.dsv'
+[0.189s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/hook/ament_prefix_path.sh'
+[0.189s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.189s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.190s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/proyectos/Descargas/Sprint/src/g10_prii3_move_turtlebot' with build type 'ament_python'
+[0.191s] Level 1:colcon.colcon_core.shell:create_environment_hook('g10_prii3_move_turtlebot', 'ament_prefix_path')
+[0.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/hook/ament_prefix_path.ps1'
+[0.191s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/hook/ament_prefix_path.dsv'
+[0.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/hook/ament_prefix_path.sh'
+[0.192s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.192s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.193s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot' with build type 'ament_python'
+[0.193s] Level 1:colcon.colcon_core.shell:create_environment_hook('g10_prii3_nav_turtlebot', 'ament_prefix_path')
+[0.193s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/hook/ament_prefix_path.ps1'
+[0.194s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/hook/ament_prefix_path.dsv'
+[0.194s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/hook/ament_prefix_path.sh'
+[0.194s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.194s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.323s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/proyectos/Descargas/Sprint/src/eurobot_gazebo'
+[0.323s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.323s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.448s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo'
+[0.448s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.448s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.575s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/proyectos/Descargas/Sprint/src/g10_prii3_move_turtlebot'
+[0.575s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.575s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.705s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot'
+[0.705s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.705s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.888s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_ext, saveopts, easy_install, test, setopt, install_lib, build_clib, upload, install_headers, sdist, compile_catalog, install_egg_info, bdist_egg, install_data, egg_info, upload_docs, register, extract_messages, bdist, bdist_wheel, symlink_data, update_catalog, init_catalog, build_scripts, bdist_rpm, bdist_dumb, dist_info, build, develop, nosetests, rotate, install_scripts, check, build_py, install, clean, alias
+[0.890s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/f1l3_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/f1l3_gazebo build --build-base /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build install --record /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/install.log --install-scripts $base/lib/f1l3_gazebo --single-version-externally-managed install_data
+[0.892s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_ext, saveopts, easy_install, test, setopt, install_lib, build_clib, upload, install_headers, sdist, compile_catalog, install_egg_info, bdist_egg, install_data, egg_info, upload_docs, register, extract_messages, bdist, bdist_wheel, symlink_data, update_catalog, init_catalog, build_scripts, bdist_rpm, bdist_dumb, dist_info, build, develop, nosetests, rotate, install_scripts, check, build_py, install, clean, alias
+[0.893s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/proyectos/Descargas/Sprint/src/g10_prii3_move_turtlebot': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g10_prii3_move_turtlebot build --build-base /home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot/build install --record /home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot/install.log --install-scripts $base/lib/g10_prii3_move_turtlebot --single-version-externally-managed install_data
+[0.896s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_ext, saveopts, easy_install, test, setopt, install_lib, build_clib, upload, install_headers, sdist, compile_catalog, install_egg_info, bdist_egg, install_data, egg_info, upload_docs, register, extract_messages, bdist, bdist_wheel, symlink_data, update_catalog, init_catalog, build_scripts, bdist_rpm, bdist_dumb, dist_info, build, develop, nosetests, rotate, install_scripts, check, build_py, install, clean, alias
+[0.897s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/g10_prii3_nav_turtlebot build --build-base /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build install --record /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/install.log --install-scripts $base/lib/g10_prii3_nav_turtlebot --single-version-externally-managed install_data
+[0.897s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_ext, saveopts, easy_install, test, setopt, install_lib, build_clib, upload, install_headers, sdist, compile_catalog, install_egg_info, bdist_egg, install_data, egg_info, upload_docs, register, extract_messages, bdist, bdist_wheel, symlink_data, update_catalog, init_catalog, build_scripts, bdist_rpm, bdist_dumb, dist_info, build, develop, nosetests, rotate, install_scripts, check, build_py, install, clean, alias
+[0.898s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/proyectos/Descargas/Sprint/src/eurobot_gazebo': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/eurobot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/eurobot_gazebo build --build-base /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build install --record /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/install.log --install-scripts $base/lib/eurobot_gazebo --single-version-externally-managed install_data
+[1.031s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo' returned '0': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/f1l3_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/f1l3_gazebo build --build-base /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build install --record /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/install.log --install-scripts $base/lib/f1l3_gazebo --single-version-externally-managed install_data
+[1.032s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo' for CMake module files
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo' for CMake config files
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/bin'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/pkgconfig/f1l3_gazebo.pc'
+[1.033s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages'
+[1.033s] Level 1:colcon.colcon_core.shell:create_environment_hook('f1l3_gazebo', 'pythonpath')
+[1.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/hook/pythonpath.ps1'
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/hook/pythonpath.dsv'
+[1.034s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/hook/pythonpath.sh'
+[1.034s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/bin'
+[1.034s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(f1l3_gazebo)
+[1.034s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/package.ps1'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/package.dsv'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/package.sh'
+[1.035s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/package.bash'
+[1.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/package.zsh'
+[1.036s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/colcon-core/packages/f1l3_gazebo)
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot' for CMake module files
+[1.037s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/proyectos/Descargas/Sprint/src/g10_prii3_move_turtlebot' returned '0': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g10_prii3_move_turtlebot build --build-base /home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot/build install --record /home/proyectos/Descargas/Sprint/build/g10_prii3_move_turtlebot/install.log --install-scripts $base/lib/g10_prii3_move_turtlebot --single-version-externally-managed install_data
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot' for CMake config files
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/lib'
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/bin'
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/lib/pkgconfig/g10_prii3_move_turtlebot.pc'
+[1.037s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/lib/python3.10/site-packages'
+[1.038s] Level 1:colcon.colcon_core.shell:create_environment_hook('g10_prii3_move_turtlebot', 'pythonpath')
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/hook/pythonpath.ps1'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/hook/pythonpath.dsv'
+[1.038s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/hook/pythonpath.sh'
+[1.038s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/bin'
+[1.038s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(g10_prii3_move_turtlebot)
+[1.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/package.ps1'
+[1.039s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/package.dsv'
+[1.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/package.sh'
+[1.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/package.bash'
+[1.039s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/g10_prii3_move_turtlebot/package.zsh'
+[1.039s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/proyectos/Descargas/Sprint/install/g10_prii3_move_turtlebot/share/colcon-core/packages/g10_prii3_move_turtlebot)
+[1.040s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot' for CMake module files
+[1.040s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot' returned '0': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/g10_prii3_nav_turtlebot build --build-base /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build install --record /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/install.log --install-scripts $base/lib/g10_prii3_nav_turtlebot --single-version-externally-managed install_data
+[1.040s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot' for CMake config files
+[1.041s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib'
+[1.041s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/bin'
+[1.041s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/pkgconfig/g10_prii3_nav_turtlebot.pc'
+[1.041s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages'
+[1.041s] Level 1:colcon.colcon_core.shell:create_environment_hook('g10_prii3_nav_turtlebot', 'pythonpath')
+[1.041s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/hook/pythonpath.ps1'
+[1.041s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/hook/pythonpath.dsv'
+[1.041s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/hook/pythonpath.sh'
+[1.041s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/bin'
+[1.041s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(g10_prii3_nav_turtlebot)
+[1.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/package.ps1'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/package.dsv'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/package.sh'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/package.bash'
+[1.042s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/package.zsh'
+[1.042s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/colcon-core/packages/g10_prii3_nav_turtlebot)
+[1.043s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo' for CMake module files
+[1.043s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/proyectos/Descargas/Sprint/src/eurobot_gazebo' returned '0': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/eurobot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/eurobot_gazebo build --build-base /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/build install --record /home/proyectos/Descargas/Sprint/build/eurobot_gazebo/install.log --install-scripts $base/lib/eurobot_gazebo --single-version-externally-managed install_data
+[1.044s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo' for CMake config files
+[1.045s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib'
+[1.045s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/bin'
+[1.045s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/pkgconfig/eurobot_gazebo.pc'
+[1.045s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages'
+[1.045s] Level 1:colcon.colcon_core.shell:create_environment_hook('eurobot_gazebo', 'pythonpath')
+[1.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/hook/pythonpath.ps1'
+[1.046s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/hook/pythonpath.dsv'
+[1.046s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/hook/pythonpath.sh'
+[1.047s] Level 1:colcon.colcon_core.environment:checking '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/bin'
+[1.047s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(eurobot_gazebo)
+[1.047s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/package.ps1'
+[1.047s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/package.dsv'
+[1.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/package.sh'
+[1.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/package.bash'
+[1.048s] INFO:colcon.colcon_core.shell:Creating package script '/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/eurobot_gazebo/package.zsh'
+[1.049s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/share/colcon-core/packages/eurobot_gazebo)
+[1.049s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.049s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.049s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.049s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.052s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.052s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.052s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.058s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.059s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/proyectos/Descargas/Sprint/install/local_setup.ps1'
+[1.059s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/proyectos/Descargas/Sprint/install/_local_setup_util_ps1.py'
+[1.060s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/proyectos/Descargas/Sprint/install/setup.ps1'
+[1.061s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/proyectos/Descargas/Sprint/install/local_setup.sh'
+[1.062s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/proyectos/Descargas/Sprint/install/_local_setup_util_sh.py'
+[1.063s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/proyectos/Descargas/Sprint/install/setup.sh'
+[1.066s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/proyectos/Descargas/Sprint/install/local_setup.bash'
+[1.067s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/proyectos/Descargas/Sprint/install/setup.bash'
+[1.068s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/proyectos/Descargas/Sprint/install/local_setup.zsh'
+[1.068s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/proyectos/Descargas/Sprint/install/setup.zsh'

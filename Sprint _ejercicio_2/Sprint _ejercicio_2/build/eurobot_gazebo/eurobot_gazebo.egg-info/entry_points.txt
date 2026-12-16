@@ -1,0 +1,5 @@
+[console_scripts]
+aruco_detector = eurobot_gazebo.aruco_detector:main
+navegar_arucos = eurobot_gazebo.navegar_arucos:main
+visual_servoing = eurobot_gazebo.visual_servoing:main
+

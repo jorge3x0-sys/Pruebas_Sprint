@@ -1,0 +1,36 @@
+[0.663s] Invoking command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/f1l3_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/f1l3_gazebo build --build-base /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build install --record /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/install.log --install-scripts $base/lib/f1l3_gazebo --single-version-externally-managed install_data
+[0.769s] running egg_info
+[0.770s] creating ../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info
+[0.770s] writing ../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/PKG-INFO
+[0.770s] writing dependency_links to ../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/dependency_links.txt
+[0.770s] writing requirements to ../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/requires.txt
+[0.770s] writing top-level names to ../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/top_level.txt
+[0.770s] writing manifest file '../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/SOURCES.txt'
+[0.770s] reading manifest file '../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/SOURCES.txt'
+[0.771s] writing manifest file '../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info/SOURCES.txt'
+[0.771s] running build
+[0.771s] running build_py
+[0.771s] creating /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build
+[0.771s] creating /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build/lib
+[0.771s] creating /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build/lib/f1l3_gazebo
+[0.771s] copying f1l3_gazebo/__init__.py -> /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build/lib/f1l3_gazebo
+[0.771s] running install
+[0.771s] running install_lib
+[0.771s] creating /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages/f1l3_gazebo
+[0.771s] copying /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build/lib/f1l3_gazebo/__init__.py -> /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages/f1l3_gazebo
+[0.772s] byte-compiling /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages/f1l3_gazebo/__init__.py to __init__.cpython-310.pyc
+[0.772s] running install_data
+[0.772s] creating /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/ament_index
+[0.772s] creating /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/ament_index/resource_index
+[0.772s] creating /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/ament_index/resource_index/packages
+[0.772s] copying resource/f1l3_gazebo -> /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/ament_index/resource_index/packages
+[0.772s] copying package.xml -> /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo
+[0.772s] creating /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/worlds
+[0.772s] copying worlds/f1l3.world -> /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/worlds
+[0.772s] creating /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/launch
+[0.772s] copying launch/f1l3_world.launch.py -> /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/share/f1l3_gazebo/launch
+[0.772s] running install_egg_info
+[0.773s] Copying ../../../../build/f1l3_gazebo/f1l3_gazebo.egg-info to /home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages/f1l3_gazebo-0.0.0-py3.10.egg-info
+[0.773s] running install_scripts
+[0.785s] writing list of installed files to '/home/proyectos/Descargas/Sprint/build/f1l3_gazebo/install.log'
+[0.802s] Invoked command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/f1l3_gazebo' returned '0': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/f1l3_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/f1l3_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/f1l3_gazebo build --build-base /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/build install --record /home/proyectos/Descargas/Sprint/build/f1l3_gazebo/install.log --install-scripts $base/lib/f1l3_gazebo --single-version-externally-managed install_data

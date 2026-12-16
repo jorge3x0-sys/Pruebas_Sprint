@@ -1,0 +1,5 @@
+  File "/home/proyectos/Descargas/Sprint/install/eurobot_gazebo/lib/python3.10/site-packages/eurobot_gazebo/navegar_arucos.py", line 107
+    main()S
+          ^
+SyntaxError: invalid syntax
+

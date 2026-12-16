@@ -1,0 +1,17 @@
+running egg_info
+writing ../../build/f1l3_gazebo/f1l3_gazebo.egg-info/PKG-INFO
+writing dependency_links to ../../build/f1l3_gazebo/f1l3_gazebo.egg-info/dependency_links.txt
+writing requirements to ../../build/f1l3_gazebo/f1l3_gazebo.egg-info/requires.txt
+writing top-level names to ../../build/f1l3_gazebo/f1l3_gazebo.egg-info/top_level.txt
+reading manifest file '../../build/f1l3_gazebo/f1l3_gazebo.egg-info/SOURCES.txt'
+writing manifest file '../../build/f1l3_gazebo/f1l3_gazebo.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/pau/Descargas/f1l3_gazebo/install/f1l3_gazebo/lib/python3.10/site-packages/f1l3_gazebo-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/f1l3_gazebo/f1l3_gazebo.egg-info to /home/pau/Descargas/f1l3_gazebo/install/f1l3_gazebo/lib/python3.10/site-packages/f1l3_gazebo-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/pau/Descargas/f1l3_gazebo/build/f1l3_gazebo/install.log'

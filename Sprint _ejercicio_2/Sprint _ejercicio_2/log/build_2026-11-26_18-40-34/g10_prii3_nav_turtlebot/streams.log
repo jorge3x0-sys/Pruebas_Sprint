@@ -1,0 +1,50 @@
+[0.657s] Invoking command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/g10_prii3_nav_turtlebot build --build-base /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build install --record /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/install.log --install-scripts $base/lib/g10_prii3_nav_turtlebot --single-version-externally-managed install_data
+[0.763s] running egg_info
+[0.763s] creating ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info
+[0.763s] writing ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/PKG-INFO
+[0.763s] writing dependency_links to ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/dependency_links.txt
+[0.763s] writing entry points to ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/entry_points.txt
+[0.763s] writing requirements to ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/requires.txt
+[0.763s] writing top-level names to ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/top_level.txt
+[0.763s] writing manifest file '../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/SOURCES.txt'
+[0.764s] reading manifest file '../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/SOURCES.txt'
+[0.764s] writing manifest file '../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info/SOURCES.txt'
+[0.764s] running build
+[0.764s] running build_py
+[0.764s] creating /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build
+[0.764s] creating /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib
+[0.764s] creating /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot
+[0.764s] copying g10_prii3_nav_turtlebot/__init__.py -> /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot
+[0.764s] copying g10_prii3_nav_turtlebot/predefined_navigation.py -> /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot
+[0.765s] copying g10_prii3_nav_turtlebot/autonomous_navigation.py -> /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot
+[0.765s] copying g10_prii3_nav_turtlebot/aruco_detector.py -> /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot
+[0.765s] running install
+[0.765s] running install_lib
+[0.765s] creating /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot
+[0.765s] copying /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot/__init__.py -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot
+[0.765s] copying /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot/predefined_navigation.py -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot
+[0.765s] copying /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot/autonomous_navigation.py -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot
+[0.765s] copying /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build/lib/g10_prii3_nav_turtlebot/aruco_detector.py -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot
+[0.765s] byte-compiling /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot/__init__.py to __init__.cpython-310.pyc
+[0.765s] byte-compiling /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot/predefined_navigation.py to predefined_navigation.cpython-310.pyc
+[0.766s] byte-compiling /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot/autonomous_navigation.py to autonomous_navigation.cpython-310.pyc
+[0.766s] byte-compiling /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot/aruco_detector.py to aruco_detector.cpython-310.pyc
+[0.767s] running install_data
+[0.767s] creating /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/ament_index
+[0.767s] creating /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/ament_index/resource_index
+[0.767s] creating /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/ament_index/resource_index/packages
+[0.767s] copying resource/g10_prii3_nav_turtlebot -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/ament_index/resource_index/packages
+[0.767s] copying package.xml -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot
+[0.767s] creating /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/launch
+[0.767s] copying launch/predefined_navigation.launch.py -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/launch
+[0.767s] copying launch/autonomous_navigation.launch.py -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/launch
+[0.767s] creating /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/config
+[0.767s] copying config/nav2_params.yaml -> /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/share/g10_prii3_nav_turtlebot/config
+[0.767s] running install_egg_info
+[0.768s] Copying ../../../../build/g10_prii3_nav_turtlebot/g10_prii3_nav_turtlebot.egg-info to /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages/g10_prii3_nav_turtlebot-0.0.0-py3.10.egg-info
+[0.768s] running install_scripts
+[0.778s] Installing aruco_detector script to /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/g10_prii3_nav_turtlebot
+[0.778s] Installing autonomous_navigation script to /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/g10_prii3_nav_turtlebot
+[0.778s] Installing predefined_navigation script to /home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/g10_prii3_nav_turtlebot
+[0.778s] writing list of installed files to '/home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/install.log'
+[0.790s] Invoked command in '/home/proyectos/Descargas/Sprint/f1l3_gazebo_final/f1l3_gazebo/src/g10_prii3_nav_turtlebot' returned '0': PYTHONPATH=/home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proyectos/Descargas/Sprint/install/g10_prii3_nav_turtlebot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/g10_prii3_nav_turtlebot build --build-base /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/build install --record /home/proyectos/Descargas/Sprint/build/g10_prii3_nav_turtlebot/install.log --install-scripts $base/lib/g10_prii3_nav_turtlebot --single-version-externally-managed install_data
