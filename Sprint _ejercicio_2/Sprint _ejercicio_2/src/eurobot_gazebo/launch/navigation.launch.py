@@ -32,7 +32,7 @@ def generate_launch_description():
     use_sim_time = LaunchConfiguration('use_sim_time')
 
     return LaunchDescription([
-        DeclareLaunchArgument('use_sim_time', default_value='true'),
+        DeclareLaunchArgument('use_sim_time', default_value='false'),
         DeclareLaunchArgument('map', default_value=os.path.join(pkg, 'maps', 'eurobot.yaml'),
                               description='Mapa del tablero'),
         DeclareLaunchArgument('params_file',
@@ -53,7 +53,7 @@ def generate_launch_description():
         Node(
             package='nav2_lifecycle_manager', executable='lifecycle_manager',
             name='lifecycle_manager_map', output='screen',
-            parameters=[{'use_sim_time': use_sim_time, 'autostart': True,
+            parameters=[{'use_sim_time': use_sim_time, 'autostart': False,
                          'node_names': ['map_server']}],
         ),
 

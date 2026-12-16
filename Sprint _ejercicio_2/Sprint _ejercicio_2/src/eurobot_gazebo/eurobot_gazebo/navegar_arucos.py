@@ -16,7 +16,7 @@ class EurobotNavigator(Node):
     def __init__(self):
         super().__init__('eurobot_navigator')
         # Activar reloj de simulación para sincronizar con Gazebo y Nav2
-        self.set_parameters([Parameter('use_sim_time', Parameter.Type.BOOL, True)])
+        self.set_parameters([Parameter('use_sim_time', Parameter.Type.BOOL, False)])
 
         self._action_client = ActionClient(self, NavigateToPose, '/navigate_to_pose')
 
